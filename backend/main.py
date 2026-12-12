@@ -192,6 +192,18 @@ app.add_middleware(
 )
 
 
+@app.get("/")
+def root():
+    return {
+        "service": app.title,
+        "status": "running",
+        "docs": "/docs",
+        "health": "/health",
+        "ai_provider": AI_PROVIDER,
+        "ai_model": AI_MODEL,
+    }
+
+
 @app.get("/health")
 def health_check():
     return {
