@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: real-estate-lead-bot-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./saas_app.db
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://your-frontend.vercel.app,http://localhost:3000
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+      - key: AI_BASE_URL
+        value: http://localhost:11434/v1
+      - key: AI_MODEL
+        value: llama3.2

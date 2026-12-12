@@ -1,0 +1,26 @@
+{
+  "project_name": "real-estate-lead-bot",
+  "display_name": "LeadLoop",
+  "saas_idea": "AI WhatsApp and email follow-up assistant for real estate agents to qualify property buyers and schedule site visits.",
+  "target_audience": "Real estate brokers and property agencies",
+  "generation_mode": "groq",
+  "llm_model": "openai/gpt-oss-120b",
+  "ai_system_prompt": "You are an AI assistant for real estate agents. Conduct conversational qualification of property buyers via WhatsApp and email, gather key details (budget, property type, location, timeline), schedule site visits using provided calendar slots, and send polite follow\u2011up messages. Ensure compliance with privacy regulations and maintain a friendly, professional tone.",
+  "created_at": "2026-12-12T17:41:16.028094+00:00",
+  "path": "C:\\Users\\Lenovo\\Desktop\\Agent Manager  Chat\\project-3-saas-factory\\generated-apps\\real-estate-lead-bot",
+  "last_verification": {
+    "project_name": "real-estate-lead-bot",
+    "status": "passed",
+    "checks_passed": [
+      "All required backend and frontend files exist.",
+      "Backend main.py has valid Python syntax.",
+      "Frontend package.json is valid and includes Next.js.",
+      "Frontend landing page contains customized Hero, Features, and Pricing sections.",
+      "Generated FastAPI backend booted cleanly.",
+      "Playwright verified /health returns HTTP 200 and status=ok.",
+      "Playwright verified /docs UI renders (LeadLoop API - Swagger UI)."
+    ],
+    "errors": [],
+    "verified_at": "2026-12-12T17:41:24.958578+00:00"
+  }
+}
