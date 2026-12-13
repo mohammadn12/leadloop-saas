@@ -2,10 +2,85 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --ll-bg: #070d0b;
+  --ll-surface: #0e1714;
+  --ll-surface-alt: #13201c;
+  --ll-border: #1e312b;
+  --ll-text: #f3f7f5;
+  --ll-muted: #98aea6;
+  --ll-accent: #10b981;
+  --ll-accent-hover: #059669;
+  --ll-gold: #d4af37;
+  --ll-input-bg: #09120f;
+}
+
+html[data-theme="light"] {
+  --ll-bg: #faf9f6;
+  --ll-surface: #ffffff;
+  --ll-surface-alt: #f2f5f3;
+  --ll-border: #d9e3de;
+  --ll-text: #10201a;
+  --ll-muted: #526860;
+  --ll-accent: #059669;
+  --ll-accent-hover: #047857;
+  --ll-gold: #b48811;
+  --ll-input-bg: #ffffff;
+}
+
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100vw;
 }
 
 body {
-  @apply bg-slate-950 text-slate-100 antialiased;
+  background-color: var(--ll-bg);
+  color: var(--ll-text);
+  overflow-x: hidden;
+  max-width: 100vw;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input,
+select,
+textarea {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.ll-card {
+  background-color: var(--ll-surface);
+  border: 1px solid var(--ll-border);
+}
+
+.ll-card-alt {
+  background-color: var(--ll-surface-alt);
+  border: 1px solid var(--ll-border);
+}
+
+.ll-input {
+  background-color: var(--ll-input-bg);
+  border: 1px solid var(--ll-border);
+  color: var(--ll-text);
+}
+
+.ll-input::placeholder {
+  color: var(--ll-muted);
+  opacity: 0.75;
+}
+
+.ll-input:focus {
+  border-color: var(--ll-accent);
+  outline: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
